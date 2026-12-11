@@ -26,8 +26,13 @@ Data can be exported as CSVs for analysis in other programs.
 - DEATHS
 - NPC_DEATHS
 - BOB_THE_CAT_SIGHTING
-- DAMAGE_TAKEN
-- DAMAGE_GIVEN
+- NPC_DAMAGE_TAKEN
+- NPC_DAMAGE_GIVEN
+- PVP_DAMAGE_TAKEN
+- PVP_DAMAGE_GIVEN
+- WORLD_HOPS
+- LOGIN_LOGOUT
+- TRADES
 
 ## How to export as CSV
 
